@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <entry name="realm_title" type="string">EU-Central-Arena</entry>
+  <entry name="max_observed_ping" type="number">65</entry>
+  <entry name="sample_window_size" type="number">5</entry>
+  <entry name="shard_layout" type="array">
+    <item type="array">
+      <item type="number">1</item>
+      <item type="string">lobby</item>
+      <item type="number">32</item>
+    </item>
+    <item type="array">
+      <item type="number">2</item>
+      <item type="string">match</item>
+      <item type="number">176</item>
+    </item>
+  </entry>
+</config>

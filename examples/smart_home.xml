@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <entry name="controller_name" type="string">HomeCore-v2</entry>
+  <entry name="target_comfort_temp" type="number">22</entry>
+  <entry name="monitored_zones_count" type="number">4</entry>
+  <entry name="alert_thresholds" type="array">
+    <item type="number">26</item>
+    <item type="array">
+      <item type="number">15</item>
+      <item type="number">30</item>
+    </item>
+    <item type="string">critical-heat</item>
+  </entry>
+</config>
